@@ -279,7 +279,26 @@ else if (a == 0) cout << "So 0";
 else cout << "So duong";
 */
 
-/**/
+/*Bài 7 : Viết chương trình nhập vào hai số x,y . Nếu x lớn hơn y và y khác 0 thì tính và hiển thị x*y
+
+long long x,y;
+cin >> x >> y;
+if (x > y && y != 0) cout << x*y;
+*/
+
+/*Bài 8: viết chương trình nhập số x từ bàn phím. Kiểm tra nếu x chẵn thì hiển thị x^2 trái lại hiển thị x^3
+
+long long x;
+cin >> x;
+if (x % 2 == 0) cout << pow(x,2);
+else cout << pow(x,3);
+*/
+
+
+
+
+
+
 
     return 0;
 }

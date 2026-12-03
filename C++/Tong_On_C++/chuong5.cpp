@@ -1,3 +1,4 @@
+#include <string>
 #include <iostream>
 #include <cmath>
 #include <iomanip>
@@ -248,6 +249,7 @@ void phuong_trinh_bac_1(long a, long b) {
 }
 */
 /*Bài 25: Định nghĩa hàm pt_bac_hai() để giải ptrình bậc 2: a*x^2 + b*x + c = 0 */
+/*
 void pt_bac_hai(double a, double b, double c) {
 	if (a == 0) {
 		if (b == 0 && c == 0) cout << "Vo so nghiem" << endl;
@@ -262,7 +264,169 @@ void pt_bac_hai(double a, double b, double c) {
 	}
 	
 }
+*/
+/*Bài 26: Viết hàm yearcal() với 3 tham số d,m,y (y >= 1900) tương ứng là ngày,tháng,năm. Hàm trả về số ngày
+tính từ mốc 1/1/1900   */
+/*
+long yearcal(long d, long m, long y) {
+	// 1. Đếm số năm nhuận của các năm trọn vẹn từ 1900 đến trước năm y
+	long nam_nhuan = 0, dem_year = 1900;
+	while (dem_year < y) {
+		if ((dem_year % 4 == 0 && dem_year % 100 != 0) || dem_year % 400 == 0) {
+			nam_nhuan++;
+		}
+		dem_year++;
+	}
 
+	// 2. Tính tổng số ngày của các tháng trọn vẹn trước tháng m trong năm y
+	long dem_month = 1;
+	long sum_dayin_month = 0;
+	while (dem_month < m) {
+		switch (dem_month) {
+		case 2:
+			if ((y % 4 == 0 && y % 100 != 0) || y % 400 == 0)
+				sum_dayin_month += 29;
+			else
+				sum_dayin_month += 28;
+			break;
+		case 1: case 3: case 5: case 7: case 8: case 10: case 12:
+			sum_dayin_month += 31;
+			break;
+		default:
+			sum_dayin_month += 30;
+			break;
+		}
+		dem_month++; // Bắt buộc phải có để tránh lặp vô tận
+	}
+
+	// 3. Tổng số ngày tính từ mốc 1/1/1900 (với 1/1/1900 là ngày thứ 1)
+	return 365 * (y - 1900) + nam_nhuan + sum_dayin_month + d;
+}
+*/ 
+/*Bài 27: Viết chương trình gồm các yêu cầu sau: 
+Viết hàm thap_phan() trả về gtrị thập phân của 1 số thực được truyền vào cho hàm    */
+/*
+double thap_phan(double a) {
+	return a - (long long)a;
+}
+*/
+/*Bài 28: Thuật toán làm tròn một chữ số thập phân đến n chữ số sau dấu phẩy thực hiện như sau:
+			Bước 1: Nhân số đó với 10^n;
+			Bước 2: Cộng thêm 0.5;	
+			Bước 3: xóa phần thập phân;
+			Bước 4: Chia số còn lại cho 10^n
+Viết hàm lam_tron() có 2 tham số, sử dụng thuật toán trên và làm tròn 1 số thập phân a về số thập phân với 
+n chữ số sau dấu phẩy   */
+/*
+double lam_tron(double a,double n) {
+	if (a >= 0) {
+		return trunc(a * pow(10, n) + 0.5) / pow(10, n);
+	}
+	else return trunc(a * pow(10, n) - 0.5) / pow(10, n);
+}
+*/
+/*Bài 31: Định nghĩa hàm đổi tiền change() gồm 7 tham số như sau:
+Tham số đầu tiên là tham trị kiểu số nguyên (interger) thể hiện tổng số tiền cần đổi,
+6 tham số  tiếp theo là tham biến kiểu số nguyên gồm hundreds, fifties, twenties, tens ,
+fives, ones tương ứng là 100.000VND, 50.000VND, 20.000VND, 10.000VND, 5.000VND, 1.000VND
+sau khi đã được đổi ra. Thân hàm thực hiện việc đổi số tiền từ tham số đầu tiên thành số
+tờ tiên tương ứng với các mệnh giá trên sao cho tổng giá trị sau khi đổi phải bằng giá trị
+nhập vào, ưu tiên đổi thành tiền có mệnh giá cao nhất có thể      */
+/*
+void change(long long tien, long long& hundreds, long long& fifties, long long& twenties,
+	long long& tens, long long& fives, long long& ones) {
+	hundreds = tien / 100000;
+	tien %= 100000;
+
+	fifties = tien / 50000;
+	tien %= 50000;
+
+	twenties = tien / 20000;
+	tien %= 20000;
+
+	tens = tien / 10000;
+	tien %= 10000;
+
+	fives = tien / 5000;
+	tien %= 5000;
+
+	ones = tien / 1000;
+}
+*/
+/*Bài 32: Định nghĩa hàm time() có một tham trị nguyên tên là seconds và 3 tham chiếu nguyên
+có tên là hours, mins, secs. Hàm này chuyển số giây truyền vào thành 1 số tương đương của giờ,
+phút, giây.  */
+/*
+void time(int seconds, int& hours, int& mins, int& secs) {
+	hours = seconds / 3600;
+	seconds %= 3600;
+	
+	mins = seconds / 60;
+	seconds %= 60;
+
+	secs = seconds;
+}
+*/
+/*Bài 33: Đinh nghĩa hàm khoang_cach() nhận tạo độ vuông góc của 2 điểm: (x1,y1) và (x2,y2)
+Tính khoảng cách giữa 2 điểm.
+Khoảng cách d giữa 2 điểm được tính bằg cthức 
+		 __________________________
+   d = \/(X2 - X1)^2 + (Y2 -Y1)^2
+*/
+/*
+double khoang_cach(double x1, double y1, double x2, double y2) {
+	return sqrt(pow(x2 - x1, 2) + pow(y2 - y1, 2));
+}
+*/
+/*bài 34: Độ võng của rầm thép phụ thuộc vào chức năng của nó. Với rầm nằm ngang tối đa là L/240 (inch)
+, với rầm đặt chéo là L/180 với L là chiều dài của xà.
+Viết hàm do_vong() để tính độ võng tối đa với tham số đầu vào là L và chức năng (nằm ngang hay chéo) và
+trả về độ võng tối đa cho phép của nó   */
+/*
+double  do_vong(double l, bool chucnang) {
+	if (chucnang) return l / 240;
+	else return l / 180;
+}
+*/
+/*Bài 36:*/
+long long random(long long m = 999) {
+	long bac = 0, temp = m;
+	while (temp > 0) {
+		temp /= 10;
+		bac++;
+	}
+	return fmod((m * (pow(10, bac / 2) - 3)), pow(10, 6));
+}
+/*Bài 37*/
+void efficency() {
+	int demkhong = 0, demmot = 0, demhai = 0, demba = 0, demtu = 0, demnam = 0, demsau = 0, dembay = 0, demtam = 0, demchin = 0;
+	long m = 123456;
+	for (int dem = 1;dem <= 1000;dem++) {
+		long m = random(m);
+		switch (m / 100000) {
+			case 0: demkhong++;break;
+				case 1: demmot++;break;
+					case 2: demhai++;break;
+						case 3: demba++;break;
+							case 4: demtu++;break;
+								case 5:demnam++;break;
+									case 6: demsau++;break;
+										case 7: dembay++;break;
+											case 8: demtam++;break;
+												case 9: demchin++;break;
+		}
+	}
+	cout << "So 0: " << demkhong << endl;
+	cout << "So 1: " << demmot << endl;
+	cout << "So 2: " << demhai << endl;
+	cout << "So 3: " << demba << endl;
+	cout << "So 4: " << demtu << endl;
+	cout << "So 5: " << demnam << endl;
+	cout << "So 6: " << demsau << endl;
+	cout << "So 7: " << dembay << endl;
+	cout << "So 8: " << demtam << endl;
+	cout << "So 9: " << demchin << endl;
+}
 
 
 

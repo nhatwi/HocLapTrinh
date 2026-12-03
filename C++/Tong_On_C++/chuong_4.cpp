@@ -241,6 +241,7 @@ while (dem_snt < n) {
 cho trước. Một số được gọi là hoàn thiện  nếu giá trị của tổng các ước số của nó 
 (không kể chính nó) bằng chính số đó
 */
+/*
 long long n,sohoanthien = 1;
 cin >> n;
 while (sohoanthien < n) {
@@ -252,7 +253,7 @@ while (sohoanthien < n) {
 	if (tong == sohoanthien) cout << sohoanthien << " ";
 	sohoanthien++;
 }
-	
+	*/
 
 
 

@@ -207,8 +207,23 @@ void vidu613() {
 }*/
 /*Ví dụ 6.14: Cho ma trận hai chiều có n dòng và m cột trong đó các phần tử là những số nguyên. Yêu cầu:
 -	Nhập m và n và mảng a vào từ bàn phím;
--	In lên màn hình giá trị lớn nhất của từng hàng của mảng;
-*/
+-	In lên màn hình giá trị lớn nhất của từng hàng của mảng;  */
+long long n, m, a[100][100];
+void vidu6_14() {
+	cin >> n >> m;
+	for(long long i = 0; i < n; i++) {
+		for(long long j = 0; j < m; j++) {
+			cin >> a[i][j];
+		}
+	}
+	for (long long i = 0; i < n; i++) {
+		long long max = a[i][0];
+		for(long long j = 0; j < m; j++) {
+			if (max < a[i][j]) max = a[i][j];
+		}
+		cout << max << endl;
+	}
+}
 
 
 

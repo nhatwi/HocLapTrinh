@@ -1,0 +1,172 @@
+#include <iostream>
+#include <cmath>
+#include <string>
+#include <iomanip>
+using namespace std;
+const double pi = 3.14159;
+/*Ví dụ 6.1: cho mảng a có n ptử, trong đó các ptử là những số nguyên. Yêu cầu:
+- Nhập n và các ptử từ bàn phím;
+- Tính và in lên màn hình trung bình cộng các ptử của mảng;
+- In lên màn hình gtrị lớn nhất và nhỏ nhất của mảng;
+Sử dụng hàm cho mỗi yêu cầu:
+*/
+/*
+int n, a[100];
+void nhap() {
+	cout << "So phan tu cua mang la: ";
+	cin >> n;
+	for (int i = 0;i < n;i++) {
+		cout << "a[" << i << "] = ";
+		cin >> a[i];
+	}
+}
+void tbc() {
+	double s = 0;
+	for (int i = 0;i < n;i++) {
+		s += a[i];
+	}
+	cout << "Trung binh cong la: " << s / n << endl;
+}
+void max_min() {
+	int max = a[0], min = a[0];
+	for (int i = 1; i < n; i++) {
+		if (max < a[i]) max = a[i];
+		if (min > a[i]) min = a[i];
+	}
+	cout << "Gia tri lon nhat trong mang la: " << max << endl;
+	cout << "Gia tri be nhat trong mang la: " << min << endl;
+}
+*/
+/*Ví dụ 6.2: Cho mảng a có n phần tử, trg đó các phần tử là những số nguyên, Yêu cầu:
+-	Nhập n và các phần tử vào bàn phím;
+-	In lên màn hình các số chẵn của mảng;
+-	In lên màn hình các số chính phương của mảng;
+sài 3 hàm cho 3 ycầu trên    */
+/*
+long long n, a[100];
+void nhap() {
+	cin >> n;
+	for (long i = 0;i < n;i++) {
+		cout << "Nhap a[" << i << "] = ";
+		cin >> a[i];
+	}
+}
+void chan() {
+	for (long i = 0;i < n;i++) {
+		if (a[i] % 2 == 0) {
+			cout << a[i] << " ";
+		}
+	}
+}
+void chinhphuong() {
+	for (long i = 0;i < n;i++) {
+		if (a[i] >= 0 && (sqrt(a[i]) == long(sqrt(a[i])))) cout << a[i] << " ";
+	}
+}
+*/
+/* Ví dụ 6.3: khai báo 3 mảng 1 chiều có tên current, resistance, và volts. Mỗi mảng 
+ chứa n ptử (n nhập vào từ bàn phím). Nhập các gtrị cho các mảng current và resistance.
+ Gtrị mảng volts  được tính như sau: volts[i] = current[i] * resistance[i]. In kết quả
+ lên màn hình theo 3 cột lần lượt là gtrị của current, resistance và volts tương ứng
+*/
+/*
+int n, current[100], resistance[100], volts[100];
+void vidu() {
+	cin >> n;
+	for (int i = 0;i < n;i++) {
+		cin >> current[i];
+	}
+	for (int i = 0;i < n;i++) {
+		cin >> resistance[i];
+	}
+	for (int i = 0;i < n;i++) {
+		volts[i] = current[i] * resistance[i];
+	}
+	cout <<setw(12)<< "current" << setw(12) << "resistance" << setw(12) << "volts" << endl;
+	for (int i = 0;i < n;i++)
+		cout << setw(12) << current[i] << setw(12) << resistance[i] << setw(12) << volts[i] << endl;
+	}
+	*/
+/*Ví dụ 6.4: cho dãy số A1, A2,...,An là các số nguyên. Yêu cầu viết ctrình thực hiện:
+-	Nhập dãy số trên từ bàn phím;
+-	In lên màn hình số hoàn thiện của dãy trên. Một số đc gọi là số hoàn thiện nếu gtrị của
+nó bằng tổng gtrị các ước số của nó k tính chính nó     */
+/*
+long long n, A[100];
+void so_hoanthien() {
+	cin >> n;
+	for (long i = 0;i < n;i++) {
+		cin >> A[i];
+	}
+	for (long i = 0;i < n;i++) {
+		long temp = 0;
+		for (long dem = 1;dem < A[i];dem++) {
+			if (A[i] % dem == 0) temp += dem;
+		}
+		if (A[i] > 0 && temp == A[i]) cout << A[i] << endl;
+
+	}
+}
+*/
+/*Ví dụ 6.5: Cho mảng a có n ptử, trong đó các ptử là những số nguyên, Yêu cầu:
+-	Nhập n và các phần tử vào bàn phím
+-	Sắp xếp mảng theo gtrị tăng dần bằng thuật toán sắp xếp kiểu lựa chọn    */
+/*
+int n, a[100];
+void vidu65() {
+	cin >> n;
+	for (int i=0;i<n;i++) {
+		cin >> a[i];
+	}
+	for (int i = 0; i < n - 1; i++) {
+		for (int j = i + 1; j < n; j++) {
+			if (a[i] > a[j]) {
+				int temp = a[i];
+				a[i] = a[j];
+				a[j] = temp;
+			}
+		}
+	}
+}
+*/
+/*Ví dụ 6.7: cho mảng a có n ptử, trong đó các ptử là những số nguyên. Yêu cầu:
+-	Nhập n và các ptử vào từ bàn phím
+-	Tìm và đếm xem có bnhiu ptử bằng 1 số k cho trước . */
+/*
+long long n, k, a[100];
+void vidu67_nhap() {
+	cin >> n >> k;
+	for (long i = 0; i < n; i++) {
+		cin >> a[i];
+	}
+}
+void vidu67() {
+	long long ptu_bang_k = 0;
+	for (long i = 0; i < n; i++) {
+		if (a[i] == k) ptu_bang_k++; 
+	}
+	cout << ptu_bang_k << endl;
+}
+*/
+/* Ví dụ 6.12: Cho một mảng gồm m dòng và n cột ghi các gtrị nguyên (0 < m,n < 100). Yêu cầu
+tính và in lên màn hình gtrị trug bình của mảng đó */
+/*
+long long m,n,a[100][100];
+void vidu612() {
+	cin >> m >> n;
+	long long tong = 0;
+	for (long long i = 0; i < m; i++) {
+		for (long long j = 0; j < n; j++) {
+			cin >> a[i][j];
+			tong += a[i][j];
+		}
+	}
+	double trungbinh = (1.0 * tong) / (m * n);
+	cout << trungbinh << endl;
+}
+*/
+/*Ví dụ 6.7: cho mảng a có n ptử, trong đó các ptử là những số nguyên. Yêu cầu:
+-	Nhập n và các ptử vào từ bàn phím
+-	In ra gtrị lớn nhất và nhỏ nhất của mảng này.
+/*
+

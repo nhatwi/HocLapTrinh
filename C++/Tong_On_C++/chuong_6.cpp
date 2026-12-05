@@ -165,8 +165,50 @@ void vidu612() {
 	cout << trungbinh << endl;
 }
 */
-/*Ví dụ 6.7: cho mảng a có n ptử, trong đó các ptử là những số nguyên. Yêu cầu:
+/*	Ví dụ 6.7: cho mảng a có n ptử, trong đó các ptử là những số nguyên. Yêu cầu:
 -	Nhập n và các ptử vào từ bàn phím
 -	In ra gtrị lớn nhất và nhỏ nhất của mảng này.
+*/
 /*
+long long n, a[100];
+void max_min() {
+	cin >> n;
+	for(long long i = 0; i < n; i++) {
+		cin >> a[i];
+	}
+	long max = a[0],min = a[0];
+	for(long long i = 1; i < n; i++) {
+		if (max < a[i]) max = a[i];
+		if (min > a[i]) min = a[i];
+	}
+	cout << max << " " << min << endl;
+}
+*/
+/* Ví dụ 6.13: Cho một mảng gồm m dòng và n cột ghi các giá trị nguyên (0 < m,n < 100). Yêu cầu in lên
+màn hình giá trị lớn nhất và nhỏ nhất của mảng này.
+*/
+
+/*long long m,n,a[100][100];
+void vidu613() {
+	cin >> m >> n;
+	for (long long i = 0; i < m; i++) {
+		for(long long j = 0; j < n; j++) {
+			cin >> a[i][j];
+		}
+	}
+	long long max = a[0][0],min = a[0][0];
+	for (long long i = 0; i < m; i++) {
+		for (long long j = 0; j < n; j++) {
+			if (max < a[i][j]) max = a[i][j];
+			if (min > a[i][j]) min = a[i][j];
+		}
+	}
+	cout << max << " " << min << endl;
+}*/
+/*Ví dụ 6.14: Cho ma trận hai chiều có n dòng và m cột trong đó các phần tử là những số nguyên. Yêu cầu:
+-	Nhập m và n và mảng a vào từ bàn phím;
+-	In lên màn hình giá trị lớn nhất của từng hàng của mảng;
+*/
+
+
 

@@ -208,7 +208,8 @@ void vidu613() {
 /*Ví dụ 6.14: Cho ma trận hai chiều có n dòng và m cột trong đó các phần tử là những số nguyên. Yêu cầu:
 -	Nhập m và n và mảng a vào từ bàn phím;
 -	In lên màn hình giá trị lớn nhất của từng hàng của mảng;  */
-long long n, m, a[100][100];
+
+/*long long n, m, a[100][100];
 void vidu6_14() {
 	cin >> n >> m;
 	for(long long i = 0; i < n; i++) {
@@ -223,7 +224,85 @@ void vidu6_14() {
 		}
 		cout << max << endl;
 	}
+}*/
+/*Ví dụ 6.15: Cho 1 mảng hai chiều kích thước m,n chỉ chứa các số 0 và 1.
+Yêu cầu :
+-	Nhập m, n và mảng a từ bàn phím;
+-	In lên màn hình các miền liên thông gồm toàn số 1 của mảng a. Mỗi miền liên thông được định nghĩa là miền
+lớn nhất toàn số 1 trong đó hai ô bất kì của miền đều liên thông với nhau theo định nghĩa nếu muốn đi từ ô này đến ô
+kia ta có thể di chuyển qua dãy các ô kề cạnh chứa toàn số 1.   */
+
+/*long i = 0; i < n; i++) {
+                long long max = a[i][0];
+                for(long long j = 0; j < m; j++) {
+                        if (max < a[i][j]) max = a[i][j];
+                }
+                cout << max << endl;
+        }
+}*/
+/*Ví dụ 6.15: Cho 1 mảng hai chiều kích thước m,n chỉ chứa các số 0 và 1.
+Yêu cầu :
+-       Nhập m, n và mảng a từ bàn phím;
+-       In lên màn hình các miền liên thông gồm toàn số 1 của mảng a. Mỗi miền liên thông được định nghĩa là miền
+lớn nhất toàn số 1 trong đó hai ô bất kì của miền đều liên thông với nhau theo định nghĩa nếu muốn đi từ ô này đến ô
+kia ta có thể di chuyển qua dãy các ô kề cạnh chứa toàn số 1.   */
+/*long long m, n, a[100][100];
+void vidu6_15() {
+
+}*/
+/*Ví dụ 6.17: Cho mảng hai chiều a có n phần tử. Yêu cầu in lên màn hình trung bình cộng các số chẵn của mảng */
+/*long long m,n,a[100][100];
+void nhapdl(long long tg[][100], long long &hang, long long &cot) {
+	cin >> m >> n;
+	for (long long i = 0;i < m;i++) {
+		for (long long j = 0; j < n; j++) {
+			cin >> a[i][j];
+		}
+	}
 }
-
-
+void tbc(long long tg[][100], long long hang, long long cot) {
+	long long dem = 0, tong = 0;
+	for (long long i = 0; i < hang; i++) {
+		for (long long j = 0; j < cot; j++) {
+			if (a[i][j] % 2 == 0) {
+				tong += a[i][j];
+				dem++;
+			}
+		}
+	}
+	if (dem == 0) cout <<"Khong co so chan"<< endl;
+	else cout << "Trung binh cong so chan la: " << double(tong) / dem << endl;
+}*/
+/*Bài 2: Viết chương trình nhập vào các gtrị cho các mảng khai báo cho bài1, sau đó in gtrị 
+các mảng lên màn hình các mảng và số ptử bao gồm:
+int grade[20]
+double volt[10]
+double amps[16]
+double[100]     */
+/*void nhapdl(long long a[], long long& so_ptu) {
+	cin >> so_ptu;
+	for (long long i = 0; i < so_ptu; i++)
+		cin >> a[i];
+}*/
+// gọi lien tục 4 lần hàm này ở main() 
+/*Bài 4 : Cho mảng a có n ptử là những số nguyên. Yêu cầu nhập mảng a từ bàn phím sau đó in ra màn hình gtrị 
+lớn nhất và nhỏ nhất của mảng  */
+/*void BAI4(long long a[], long long& so_ptu) {
+	cin >> so_ptu;
+	for (long long i = 0; i < so_ptu; i++) {
+		cin >> a[i];
+	}
+	long long max = a[0], min = a[0];
+	for (long long i = 1; i < so_ptu; i++) {
+		if (max < a[i]) max = a[i];
+		if (min > a[i]) min = a[i];
+	}
+	cout << max << " " << min;
+}*/
+/*BÀI 6: Viết chương trình nhập n ptử số nguyên. Nhập ptử cần tìm kiếm X. Nếu trong n phần tử  đã nhập có 
+X báo "tim thay", "so lan tim thay" ,và "cac vi tri tim thay", ngược lại báo "khong tim thay"     */
+void BAI6(long long a[],long long so_ptu) {
+	cin >> so_ptu;
+	for (long long i )
+}
 

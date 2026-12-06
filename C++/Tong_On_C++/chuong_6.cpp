@@ -209,7 +209,7 @@ void vidu613() {
 -	Nhập m và n và mảng a vào từ bàn phím;
 -	In lên màn hình giá trị lớn nhất của từng hàng của mảng;  */
 long long n, m, a[100][100];
-void vidu6_14() {
+/*void vidu6_14() {
 	cin >> n >> m;
 	for(long long i = 0; i < n; i++) {
 		for(long long j = 0; j < m; j++) {
@@ -223,7 +223,58 @@ void vidu6_14() {
 		}
 		cout << max << endl;
 	}
+}*/
+/*
+Ví dụ 6.15: Cho mảng hai chiều kích thước m,n chỉ chứa các số 0 và 1.
+Yêu cầu:
+-	Nhập m, n và mảng a từ bàn phím;
+-	In lên màn hình các miền liên thông gồm toàn số 1 của mảng a. Mỗi miền liên thông được định nghĩa
+là miền lớn nhất toàn số 1 trong đó hai ô bất kì của miền đều liên thông với nhau theo định nghĩa
+nếu muốn đi từ ô này đến ô kia có thể di chuyển qua dãy các ô kề cạnh chứa toàn số 1    */
+
+/*long long m, n, a[100][100];
+//Thuật toán loang
+void thuat_toan_loang(long long i,long long j) {
+	if (i < 0 || i >= m || j < 0 || j >= n || a[i][j] == 0) {
+		return;
+	}
+	// Nếu đứng tại ô hợp lệ thì in tọa độ
+	cout << "(" << i << " " << j << ")" ;
+	a[i][j] = 0;
+	thuat_toan_loang(i + 1,j);
+	thuat_toan_loang(i - 1,j);
+	thuat_toan_loang(i,j + 1);
+	thuat_toan_loang(i,j - 1);
 }
+void vidu6_15() {
+	cin >> m >> n;
+	for (long long i = 0; i < m ; i++) {
+		for (long long j = 0; j < n; j++) {
+			cin >> a[i][j];
+		}
+	}
+	long long dem = 0;
+	for (long long i = 0; i < m; i++) {
+		for (long long j = 0; j < n; j++) {
+			if (a[i][j] == 1) {
+				dem++;
+				cout << "Mien thu: " << dem << endl;
+				thuat_toan_loang(i, j);
+			}
+		}
+	}
+}*/
+/*Hãy sắp xếp 8 quân hậu trên bàn cờ quốc tế sao cho không có hai quân hậu nào là khống chế nhau  */
+
+
+
+
+
+
+
+
+
+
 
 
 

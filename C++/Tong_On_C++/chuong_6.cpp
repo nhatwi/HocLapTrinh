@@ -319,17 +319,42 @@ void BAI4(long long a[], long long& so_ptu) {
 		if (min > a[i]) min = a[i];
 	}
 	cout << max << " " << min;
-}
-*/
+}*/
 
 /*Hãy sắp xếp 8 quân hậu trên bàn cờ quốc tế sao cho không có hai quân hậu nào là khống chế nhau  */
 
 /*BÀI 6: Viết chương trình nhập n ptử số nguyên. Nhập ptử cần tìm kiếm X. Nếu trong n phần tử đã nhập có 
 X báo "tim thay", "so lan tim thay" ,và "cac vi tri tim thay", ngược lại báo "khong tim thay"     */
-void BAI6(long long a[], long long &so_ptu) {
+/*void BAI6(long long a[], long long &so_ptu) {
 	cin >> so_ptu;
 	for (long long i = 0; i < so_ptu; i++) {
 		cin >> a[i];
 	}
-	// Cậu viết tiếp phần nhập X và tìm kiếm ở đây nhé
 }
+void Kiem_X(long long a[], long long so_ptu, long long X) {
+	long long dem = 0;
+	for (long long i = 0; i < so_ptu ; i++) {
+		if (a[i] == X) {
+			dem++;
+		}
+	}
+	if (dem > 0) {
+		cout << "Tim thay" << endl << "So lan tim thay la: " << dem << "cac vi tri bao gom: ";
+			for (long long i = 0; i < so_ptu; i++) {
+				if (a[i] == X) cout << i << " ";
+	}
+}
+	else cout << "Khong tim thay" << endl;
+}*/
+/*BÀI 7: Cho dãy số a1,a2,....an là các só nguyên. Yêu cầu viết chương trình thực hiện: 
+a) Nhập dãy số trên từ bàn phím
+b) Tìm dãy con liên tiếp dài nhất tạo thành cấp số cộng của dãy số trên;
+c) Tìm dãy con liên tiếp dài nhất tạo thành cấp số nhân của dãy số trên;    */
+
+
+
+
+
+
+
+

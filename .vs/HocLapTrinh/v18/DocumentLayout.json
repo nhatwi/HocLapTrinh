@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\nhatwi\\Documents\\HocLapTrinh\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nhatwi\\Documents\\HocLapTrinh\\C\u002B\u002B\\chuong6_mang\\ch\u01B0\u01A1ng6_m\u1EA3ng.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:C\u002B\u002B\\chuong6_mang\\ch\u01B0\u01A1ng6_m\u1EA3ng.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nhatwi\\Documents\\HocLapTrinh\\C\u002B\u002B\\Tong_On_C\u002B\u002B\\chuong_6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:C\u002B\u002B\\Tong_On_C\u002B\u002B\\chuong_6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +19,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ch\u01B0\u01A1ng6_m\u1EA3ng.cpp",
-              "DocumentMoniker": "C:\\Users\\nhatwi\\Documents\\HocLapTrinh\\C\u002B\u002B\\chuong6_mang\\ch\u01B0\u01A1ng6_m\u1EA3ng.cpp",
-              "RelativeDocumentMoniker": "C\u002B\u002B\\chuong6_mang\\ch\u01B0\u01A1ng6_m\u1EA3ng.cpp",
-              "ToolTip": "C:\\Users\\nhatwi\\Documents\\HocLapTrinh\\C\u002B\u002B\\chuong6_mang\\ch\u01B0\u01A1ng6_m\u1EA3ng.cpp",
-              "RelativeToolTip": "C\u002B\u002B\\chuong6_mang\\ch\u01B0\u01A1ng6_m\u1EA3ng.cpp",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAqwAwAAAAWAAAAAAAAAA==",
+              "Title": "chuong_6.cpp",
+              "DocumentMoniker": "C:\\Users\\nhatwi\\Documents\\HocLapTrinh\\C\u002B\u002B\\Tong_On_C\u002B\u002B\\chuong_6.cpp",
+              "RelativeDocumentMoniker": "C\u002B\u002B\\Tong_On_C\u002B\u002B\\chuong_6.cpp",
+              "ToolTip": "C:\\Users\\nhatwi\\Documents\\HocLapTrinh\\C\u002B\u002B\\Tong_On_C\u002B\u002B\\chuong_6.cpp",
+              "RelativeToolTip": "C\u002B\u002B\\Tong_On_C\u002B\u002B\\chuong_6.cpp",
+              "ViewState": "AgIAAFsBAAAAAAAAAAAAAMcBAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-21T01:22:16.749Z",
+              "WhenOpened": "2026-12-06T20:17:18.046Z",
               "EditorCaption": "",
               "OwnerCaption": "%3"
             }

@@ -350,11 +350,106 @@ void Kiem_X(long long a[], long long so_ptu, long long X) {
 a) Nhập dãy số trên từ bàn phím
 b) Tìm dãy con liên tiếp dài nhất tạo thành cấp số cộng của dãy số trên;
 c) Tìm dãy con liên tiếp dài nhất tạo thành cấp số nhân của dãy số trên;    */
+/*void nhapdl(long long a[], long long& so_ptu) {
+	cin >> so_ptu;
+	for (long long i = 0;i < so_ptu;i++) {
+		cin >> a[i];
+	}
+}
+void csc(long long a[], long long so_ptu) {
+	if (so_ptu <= 0) return;
+	
+	long long max_len = 1, start = 0;
+	if (so_ptu >= 2) {
+		long long cur_len = 2;
+		max_len = 2;
+		long long d = a[1] - a[0];
 
+		for (long long i = 2;i < so_ptu;i++) {
+			if (a[i] - a[i - 1] == d) {
+				cur_len++;
+				if (cur_len > max_len) {
+					max_len = cur_len;
+					start = i - max_len + 1;
+				}
+			}
+				else
+				{
+					d = a[i] - a[i - 1];
+					cur_len = 2;
+				}
+			}
+		}
+		cout << "CSC dai nhat la: ";
+		for (long long i = start; i < start + max_len;i++) {
+			cout << a[i] << " ";
+		}
+	}
+	cout << endl;
+}
 
+void csn(long long a[], long long so_ptu) {
+	if (so_ptu <= 0) return;
+	long long cur_len = 1, max_len = 1, start = 0;
+	for (long long i = 1; i < so_ptu; i++) {
+		if (cur_len == 1) {
+			if (!(a[i - 1] == 0 && a[i] != 0)) {
+				cur_len = 2;
+			}
+		}
+		else {
+			if (a[i - 1] * a[i - 1] == a[i] * a[i - 2] && !(a[i - 1] == 0 && a[i] != 0)) {
+				cur_len++;
+			}
+			else	{
+				if (!(a[i - 1] == 0 && a[i] != 0)) cur_len = 2;
+				else cur_len = 1;
+				}
+			}
+		}
+		if (cur_len > max_len) {
+			max_len = cur_len;
+			start = i - max_len + 1;
+		}
+	}
+	cout << " CSN dai nhat la: ";
+	for (long long i = start; i < start + max_len; i++) {
+		cout << a[i] << " ";
+	}
+	cout << endl;
+}*/
+/*BÀI 8: Cho dãy số a1,a2,....an là các só nguyên. Yêu cầu viết chương trình thực hiện: 
+a) Nhập dãy số trên từ bàn phím;
+b) Sắp xếp dãy số trên thành thành 1 dãy có dạng sóng. Một dãy 
+có dạng sóng a1,a2,...,an nếu (ai - a(i-1)) * (ai - a(i+1)) >= 0 với mọi i = 2,..,n-1.
+*/
+/*void nhapdl(long long a[], long long& so_ptu) {
+	cin >> so_ptu;
+	for (long long i = 0; i < so_ptu; i++) {
+		cin >> a[i];
+	}
+}
+void dangsong(long long a[], long long so_ptu) {
+	for (long long i = 0; i < so_ptu; i++) {
+		for (long long j = i + 1; j < so_ptu; j++) {
+			if (a[i] > a[j]) {
+				long long temp = a[i];
+				a[i] = a[j];
+				a[j] = temp;
+			}
+		}
+	}
+	for (long long i = 0; i < so_ptu - 1; i += 2) {
+		long long temp = a[i];
+		a[i] = a[i + 1];
+		a[i + 1] = temp;
+	}
+}
 
-
-
-
-
+void xuatdl(long long a[], long long so_ptu) {
+	for (long long i = 0; i < so_ptu; i++) {
+		cout << a[i] << " ";
+	}
+	cout << endl;
+}*/
 

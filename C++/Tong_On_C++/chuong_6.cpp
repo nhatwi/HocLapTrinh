@@ -452,4 +452,38 @@ void xuatdl(long long a[], long long so_ptu) {
 	}
 	cout << endl;
 }*/
+/*BÀI 9: Để xác định tính ngẫu nhiên của 1 dãy số, người ta phát hiện ra các đoạn lặp trên dãy số đó. Cho dãy n số a1,a2,...,an, đoạn lặp lại có độ
+dài k được định nghĩa như sau: 
+a[i] = a[j]
+a[i+1] = a[j+1]
+a[i+k] = a[j+k], (j + k <= n)
+nhập dãy số và tìm đoạn lặp dài nhất trong dãy đó    */
+void nhapdl(long long a[], long long& so_ptu) {
+		cin >> so_ptu;
+		for (long long i = 0 ; i < so_ptu; i++) {
+			cin >> a[i];
+		}
+}
+void tinhngaunhien(long long a[], long long so_ptu) {
+	long long max_len = 0, start = 0;
+	for (long long i = 0; i < so_ptu - 1 ; i++) {
+		for (long long j = i + 1; j < so_ptu; j++) {
+			long long len = 0;
+			while (j + len < so_ptu && a[i+len] == a[j+len]) {
+				len++;
+			}
+			if (len > max_len) {
+				max_len = len;
+				start = i;
+			}
+		}
+	}
+	if (max_len == 0) cout << "Khong co so nao lap lai" << endl;
+	for (long long i = start ; i < start + max_len; i++) {
+		cout << a[i] << " ";
+	}
+	cout << endl;	
+}
+
+
 

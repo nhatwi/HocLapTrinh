@@ -64,7 +64,7 @@ void chinhphuong() {
 	}
 }
 */
-/* Ví dụ 6.3: khai báo 3 mảng 1 chiều có tên current, resistance, và volts. Mỗi mảng 
+/* Ví dụ 6.3: khai báo 3 mảng 1 chiều có tên current, resistance, và volts. Mỗi mảng
  chứa n ptử (n nhập vào từ bàn phím). Nhập các gtrị cho các mảng current và resistance.
  Gtrị mảng volts  được tính như sau: volts[i] = current[i] * resistance[i]. In kết quả
  lên màn hình theo 3 cột lần lượt là gtrị của current, resistance và volts tương ứng
@@ -143,7 +143,7 @@ void vidu67_nhap() {
 void vidu67() {
 	long long ptu_bang_k = 0;
 	for (long i = 0; i < n; i++) {
-		if (a[i] == k) ptu_bang_k++; 
+		if (a[i] == k) ptu_bang_k++;
 	}
 	cout << ptu_bang_k << endl;
 }
@@ -291,7 +291,7 @@ void tbc(long long tg[][100], long long hang, long long cot) {
 }
 */
 
-/*Bài 2: Viết chương trình nhập vào các gtrị cho các mảng khai báo cho bài 1, sau đó in gtrị 
+/*Bài 2: Viết chương trình nhập vào các gtrị cho các mảng khai báo cho bài 1, sau đó in gtrị
 các mảng lên màn hình các mảng và số ptử bao gồm:
 int grade[20]
 double volt[10]
@@ -305,7 +305,7 @@ void nhapdl(long long a[], long long& so_ptu) {
 }
 */
 
-/*Bài 4 : Cho mảng a có n ptử là những số nguyên. Yêu cầu nhập mảng a từ bàn phím sau đó in ra màn hình gtrị 
+/*Bài 4 : Cho mảng a có n ptử là những số nguyên. Yêu cầu nhập mảng a từ bàn phím sau đó in ra màn hình gtrị
 lớn nhất và nhỏ nhất của mảng  */
 /*
 void BAI4(long long a[], long long& so_ptu) {
@@ -323,7 +323,7 @@ void BAI4(long long a[], long long& so_ptu) {
 
 /*Hãy sắp xếp 8 quân hậu trên bàn cờ quốc tế sao cho không có hai quân hậu nào là khống chế nhau  */
 
-/*BÀI 6: Viết chương trình nhập n ptử số nguyên. Nhập ptử cần tìm kiếm X. Nếu trong n phần tử đã nhập có 
+/*BÀI 6: Viết chương trình nhập n ptử số nguyên. Nhập ptử cần tìm kiếm X. Nếu trong n phần tử đã nhập có
 X báo "tim thay", "so lan tim thay" ,và "cac vi tri tim thay", ngược lại báo "khong tim thay"     */
 /*void BAI6(long long a[], long long &so_ptu) {
 	cin >> so_ptu;
@@ -346,7 +346,7 @@ void Kiem_X(long long a[], long long so_ptu, long long X) {
 }
 	else cout << "Khong tim thay" << endl;
 }*/
-/*BÀI 7: Cho dãy số a1,a2,....an là các só nguyên. Yêu cầu viết chương trình thực hiện: 
+/*BÀI 7: Cho dãy số a1,a2,....an là các só nguyên. Yêu cầu viết chương trình thực hiện:
 a) Nhập dãy số trên từ bàn phím
 b) Tìm dãy con liên tiếp dài nhất tạo thành cấp số cộng của dãy số trên;
 c) Tìm dãy con liên tiếp dài nhất tạo thành cấp số nhân của dãy số trên;    */
@@ -358,7 +358,7 @@ c) Tìm dãy con liên tiếp dài nhất tạo thành cấp số nhân của d�
 }
 void csc(long long a[], long long so_ptu) {
 	if (so_ptu <= 0) return;
-	
+
 	long long max_len = 1, start = 0;
 	if (so_ptu >= 2) {
 		long long cur_len = 2;
@@ -418,9 +418,9 @@ void csn(long long a[], long long so_ptu) {
 	}
 	cout << endl;
 }*/
-/*BÀI 8: Cho dãy số a1,a2,....an là các só nguyên. Yêu cầu viết chương trình thực hiện: 
+/*BÀI 8: Cho dãy số a1,a2,....an là các só nguyên. Yêu cầu viết chương trình thực hiện:
 a) Nhập dãy số trên từ bàn phím;
-b) Sắp xếp dãy số trên thành thành 1 dãy có dạng sóng. Một dãy 
+b) Sắp xếp dãy số trên thành thành 1 dãy có dạng sóng. Một dãy
 có dạng sóng a1,a2,...,an nếu (ai - a(i-1)) * (ai - a(i+1)) >= 0 với mọi i = 2,..,n-1.
 */
 /*void nhapdl(long long a[], long long& so_ptu) {
@@ -453,12 +453,12 @@ void xuatdl(long long a[], long long so_ptu) {
 	cout << endl;
 }*/
 /*BÀI 9: Để xác định tính ngẫu nhiên của 1 dãy số, người ta phát hiện ra các đoạn lặp trên dãy số đó. Cho dãy n số a1,a2,...,an, đoạn lặp lại có độ
-dài k được định nghĩa như sau: 
+dài k được định nghĩa như sau:
 a[i] = a[j]
 a[i+1] = a[j+1]
 a[i+k] = a[j+k], (j + k <= n)
 nhập dãy số và tìm đoạn lặp dài nhất trong dãy đó    */
-void nhapdl(long long a[], long long& so_ptu) {
+/*void nhapdl(long long a[], long long& so_ptu) {
 		cin >> so_ptu;
 		for (long long i = 0 ; i < so_ptu; i++) {
 			cin >> a[i];
@@ -482,8 +482,121 @@ void tinhngaunhien(long long a[], long long so_ptu) {
 	for (long long i = start ; i < start + max_len; i++) {
 		cout << a[i] << " ";
 	}
-	cout << endl;	
+	cout << endl;
+}*/
+/*Bài 10. Cho dãy số ai, a2 , an là các số nguyên. Yêu cầu viết chương trình thực hiện:
+a)Nhập dãy số trên từ bàn phím.
+b)In lên màn hình các số nguyên tố của dãy.*/
+/*void nhapdl(long long a[], long long &so_ptu)
+{
+	cin >> so_ptu;
+	for (long long i = 0; i < so_ptu; i++)
+		cin >> a[i];
+}
+void snt(long long a[], long long so_ptu)
+{
+	for (long long i = 0; i < so_ptu; i++)
+	{
+		long long dem = 0;
+		for (long long j = 1; j <= a[i]; j++)
+		{
+			if (a[i] % j == 0)
+				dem++;
+		}
+		if (dem == 2)
+			cout << a[i] << " ";
+	}
+}*/
+/*Bài 11. Cho dãy số ai, a2 ,....,an là các số nguyên. Yêu cầu viết chương
+
+trình thực hiện:
+a)Nhập dãy số trên từ bàn phím.
+b)In lên màn hình các số chính phương của dãy trên.*/
+/*
+void nhapdl(long long a[], long long &so_ptu)
+{
+	cin >> so_ptu;
+	for (long long i = 0; i < so_ptu; i++)
+	{
+		cin >> a[i];
+	}
+}
+void so_chinh_phuong(long long a[], long long so_ptu)
+{
+	for (long long i = 0; i < so_ptu; i++)
+	{
+		if (a[i] >= 0)
+		{
+			if (sqrt(a[i]) == (long long)(sqrt(a[i])))
+				cout << a[i];
+		}
+	}
+}*/
+
+/*Bài 12. Cho dãy số ai, a 2 , ..., an là các số thực. Yêu cầu viết chương trình
+thực hiện:
+a) Nhập dãy sổ trên từ bàn phím.
+b) In lên màn hình các bộ ba số có tổng lớn hon 100.*/
+/*void nhap(double a[], long long &so_ptu)
+	cin >> so_ptu;
+	for (long long i = 0; i < so_ptu; i++)
+	{
+		cin >> a[i];
+	}
 }
 
-
-
+void tong_3_so_lonhon_100(double a[], long long so_ptu)
+{
+	for (long long i = 0; i < so_ptu - 2; i++)
+	{
+		for (long long j = i + 1; j < so_ptu - 1; j++)
+		{
+			for (long long k = j + 1; k < so_ptu; k++)
+			{
+				if (a[i] + a[j] + a[k] > 100)
+				{
+					cout << a[i] << " " << a[j] << " " << a[k] << endl;
+				}
+			}
+		}
+	}
+}*/
+/*Bài 13. Cho dãy số ai, a2 ,..., an là các số nguyên. Yêu cầu viết chương
+trinh thực hiện:
+a) Nhập dãy số trên từ bàn phím.
+b)Sắp xếp dãy số trên theo thứ tụ giá trị tuyệt đối tăng dần rồi in
+kết quả lên màn hình.*/
+/*void nhapdl(long long a[], long long &so_ptu)
+{
+	cin >> so_ptu;
+	for (long long i = 0; i < so_ptu; i++)
+	{
+		cin >> a[i];
+	}
+}
+void sap_xep_gtri_tuyetdoi(long long a[], long long so_ptu)
+{
+	for (long long i = 0; i < so_ptu; i++)
+	{
+		for (long long j = i + 1; j < so_ptu; j++)
+		{
+			if (abs(a[i]) > abs(a[j]))
+			{
+				long long temp = a[i];
+				a[i] = a[j];
+				a[j] = temp;
+			}
+		}
+	}
+}
+void xuatdl(long long a[], long long so_ptu)
+{
+	for (long long i = 0; i < so_ptu; i++)
+	{
+		cout << a[i] << " ";
+	}
+	cout << endl;
+}*/
+/*Bài 14. Viết chương trinh nhập màng a một chiều vào từ bàn phím, sắp
+xếp giá trị các phần tử của mảng theo thứ tụ tăng dần bằng phương pháp
+bubble sort.*/

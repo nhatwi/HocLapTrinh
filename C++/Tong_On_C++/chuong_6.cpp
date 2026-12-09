@@ -598,5 +598,6 @@ void xuatdl(long long a[], long long so_ptu)
 	cout << endl;
 }*/
 /*Bài 14. Viết chương trinh nhập màng a một chiều vào từ bàn phím, sắp
+
 xếp giá trị các phần tử của mảng theo thứ tụ tăng dần bằng phương pháp
 bubble sort.*/
